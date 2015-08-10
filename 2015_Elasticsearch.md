@@ -38,9 +38,11 @@
 
 ## 발표 자료
 
-| 재목        | 자료           | 발표자  | 
+| 제목        | 자료           | 발표자  | 
 | ------------- |:-------------:| -----:| 
 | 시작발표 | [erlang 기초](http://www.slideshare.net/HyeonSeokChoi/erlang-51203196) |  최현석 |
+| 1장 | []() |  정민철 |
+| 2장 | [자료색인](https://github.com/andstudy/afternoon/blob/master/2015/elasticsearch/%EC%9E%90%EB%A3%8C%EC%83%89%EC%9D%B8.pdf) | 박주희 |
 
 
 ## 회비내역 
