@@ -43,7 +43,7 @@
 | ch.7 데이터에서 의미 추출하기 | [자료링크](http://www.slideshare.net/namyounglee104/ss-49907480)  | 이남영 |
 | ch.8 추천엔진 | [자료링크](http://www.slideshare.net/jinpilchung/8-50150869)  | 정진필 |
 | ch.9 데이터 시각화와 사기 탐지 | [자료링크](http://www.slideshare.net/devgrapher/doing-data-science-chapter-9) | 김지훈 |
-|ch.10 소셜네트워크와 데이터 저널리즘 | [자료링크](https://code.google.com/p/architect/source/browse/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%A0%80%EB%84%90%EB%A6%AC%EC%A6%98_10%EC%9E%A5_%EC%95%84%EA%BF%88%EC%82%AC.pdf?name=master) | 이혜림 |
+|ch.10 소셜네트워크와 데이터 저널리즘 | [자료링크](https://github.com/andstudy/afternoon/blob/master/2015/doingDataScience/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%A0%80%EB%84%90%EB%A6%AC%EC%A6%98_10%EC%9E%A5_%EC%95%84%EA%BF%88%EC%82%AC.pdf) | 이혜림 |
 |ch.11 인과성 | [자료링크](http://www.slideshare.net/ocworld/doing-data-science-chap11) | 오근현|
 |ch.12 역학 | [자료링크](http://www.slideshare.net/namyounglee104/12-50661486) | 이남영|
 |ch.13 데이터경진대회의 교훈 | [자료링크](http://www.slideshare.net/HyeonSeokChoi/13-50699490) | 최현석 |
