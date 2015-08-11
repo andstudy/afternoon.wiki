@@ -31,26 +31,27 @@
 | 7주 | 2015-07-18 | 12장: 이남영 | 13장: 최현석 | 14장: 박민규  |
 
 
-== 발표 자료 ==
-|| 제목 || 자료 || 이름 || 
-|| ch2. 통계적 추론, 탐색적 데이터분석과 데이터 과학 과정 || [http://www.slideshare.net/minq1205/doing-data-sciencech2 자료링크] || 박민규 ||
-|| ch3. 알고리즘 || [http://www.slideshare.net/cc612/ch3-49361032 자료링크] || 정민철 ||
-||  ch.4 스팸필터, 나이브 베이즈 경합      ||    [http://www.slideshare.net/ocworld/doing-data-science-chap4 자료링크]   ||  오근현     ||
-||  ch.5 로지스틱 회귀     ||   [http://www.slideshare.net/HyeonSeokChoi/doing-datascience-ch05 자료링크]    ||  최현석     ||
-|| ch.6 시간 기록과 금융 모형화 || [http://www.slideshare.net/cc612/dds-ch6 자료링크] || 정민철 ||
-|| ch.7 데이터에서 의미 추출하기 || [http://www.slideshare.net/namyounglee104/ss-49907480 자료링크]  || 이남영 ||
-|| ch.8 추천엔진 || [http://www.slideshare.net/jinpilchung/8-50150869 자료링크]  || 정진필 ||
-|| ch.9 데이터 시각화와 사기 탐지 || [http://www.slideshare.net/devgrapher/doing-data-science-chapter-9 자료링크] || 김지훈 ||
-||ch.10 소셜네트워크와 데이터 저널리즘 ||[https://code.google.com/p/architect/source/browse/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%A0%80%EB%84%90%EB%A6%AC%EC%A6%98_10%EC%9E%A5_%EC%95%84%EA%BF%88%EC%82%AC.pdf?name=master 자료링크] || 이혜림 ||
-||ch.11 인과성 || [http://www.slideshare.net/ocworld/doing-data-science-chap11 자료링크] || 오근현||
-||ch.12 역학 || [http://www.slideshare.net/namyounglee104/12-50661486 자료링크] || 이남영||
-||ch.13 데이터경진대회의 교훈 || [http://www.slideshare.net/HyeonSeokChoi/13-50699490 자료링크] || 최현석 ||
-||ch.14 데이터공학 || [] || 박민규 ||
+## 발표 자료
 
-== 참고 자료 ==
+| 제목        | 자료           | 발표자  | 
+| ------------- |:-------------:| -----:| 
+| ch2. 통계적 추론, 탐색적 데이터분석과 데이터 과학 과정 | [자료링크](http://www.slideshare.net/minq1205/doing-data-sciencech2) | 박민규 |
+| ch3. 알고리즘 | [자료링크](http://www.slideshare.net/cc612/ch3-49361032) | 정민철 |
+|  ch.4 스팸필터, 나이브 베이즈 경합   |    [자료링크](http://www.slideshare.net/ocworld/doing-data-science-chap4)   |  오근현     |
+|  ch.5 로지스틱 회귀     |   [자료링크](http://www.slideshare.net/HyeonSeokChoi/doing-datascience-ch05)    |  최현석     |
+| ch.6 시간 기록과 금융 모형화 | [자료링크](http://www.slideshare.net/cc612/dds-ch6) | 정민철 |
+| ch.7 데이터에서 의미 추출하기 | [자료링크](http://www.slideshare.net/namyounglee104/ss-49907480)  | 이남영 |
+| ch.8 추천엔진 | [자료링크](http://www.slideshare.net/jinpilchung/8-50150869)  | 정진필 |
+| ch.9 데이터 시각화와 사기 탐지 | [자료링크](http://www.slideshare.net/devgrapher/doing-data-science-chapter-9) | 김지훈 |
+|ch.10 소셜네트워크와 데이터 저널리즘 | [자료링크](https://code.google.com/p/architect/source/browse/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%A0%80%EB%84%90%EB%A6%AC%EC%A6%98_10%EC%9E%A5_%EC%95%84%EA%BF%88%EC%82%AC.pdf?name=master) | 이혜림 |
+|ch.11 인과성 | [자료링크](http://www.slideshare.net/ocworld/doing-data-science-chap11) | 오근현|
+|ch.12 역학 | [자료링크](http://www.slideshare.net/namyounglee104/12-50661486) | 이남영|
+|ch.13 데이터경진대회의 교훈 | [자료링크](http://www.slideshare.net/HyeonSeokChoi/13-50699490) | 최현석 |
+|ch.14 데이터공학 | [] | 박민규 |
 
 
-== 회비내역 ==
+
+## 회비내역 
 
 || 날짜 || 입금 || 출금 || 용도 || 기타 ||
 || 5.30 || 70,000 ||  || 회비 || 박민규, 김지훈, 정민철, 이남영, 오근현, 정진필, 최현석 ||
@@ -60,8 +61,6 @@
 || total || 70,000 ||  109,700  ||  -39,700   ||  ||
 
 
-== 출석부 ==
-|| 날짜 || 참석자 ||
 
 == 시작 소감 ==
 || 박민규 || 이번 스터디는 꼭 완주하고 싶다. ||
