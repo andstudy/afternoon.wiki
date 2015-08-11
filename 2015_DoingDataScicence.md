@@ -35,6 +35,7 @@
 
 | 제목        | 자료           | 발표자  | 
 | ------------- |:-------------:| -----:| 
+| 시작 발표 | [SDF 2015 참관기](http://ccc612.github.io/2015/05/21/SDF-2015.html) | 정민철 |
 | ch2. 통계적 추론, 탐색적 데이터분석과 데이터 과학 과정 | [자료링크](http://www.slideshare.net/minq1205/doing-data-sciencech2) | 박민규 |
 | ch3. 알고리즘 | [자료링크](http://www.slideshare.net/cc612/ch3-49361032) | 정민철 |
 |  ch.4 스팸필터, 나이브 베이즈 경합   |    [자료링크](http://www.slideshare.net/ocworld/doing-data-science-chap4)   |  오근현     |
