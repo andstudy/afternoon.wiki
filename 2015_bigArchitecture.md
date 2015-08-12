@@ -30,7 +30,7 @@
 | 5장 |   [람다아키텍처](http://www.slideshare.net/HyeonSeokChoi/ss-47539099)| 최현석 |
 | 6-1장 | [대용량 서비스 레퍼런스 아키텍처-1](http://www.slideshare.net/cc612/ch6-part1)| 정민철  |
 | 6-2장 | [대용량 서비스 레퍼런스 아키텍처-2](http://www.slideshare.net/cinari4/ss-47568294)| 최문규  |
-| 7장 |  [NoSQL 아키텍처](https://code.google.com/p/architect/source/browse/%E1%84%8B%E1%85%A1%E1%84%81%E1%85%AE%E1%86%B7%E1%84%89%E1%85%A1_NoSQL.pptx?name=master)| 이혜림 |
+| 7장 |  [NoSQL 아키텍처](https://github.com/andstudy/afternoon/blob/master/2015/bigArchitecture/%EC%95%84%EA%BF%88%EC%82%AC_NoSQL.pdf)| 이혜림 |
 | 8장 | [성능 엔지니어링의 정의와 범위](http://www.slideshare.net/HyeonSeokChoi/8-48034509) | 최현석 |
 | 9장 | [jvm과 톰켓 튜닝](http://www.slideshare.net/cinari4/jvmgc) | 최문규 |
 | 10장 | [애플리케이션 서버의 병목_발견_방법](http://www.slideshare.net/cc612/ch10-48277394) | 정민철 |
@@ -47,4 +47,3 @@
 | 05.09 |  | 16,800 | 뒷풀이 | 공차 |
 | 05.16 |  | 46,000 | 뒷풀이 | 공차 |
 | total | 60,000 | 79,800 | -19,800 |  |
-
