@@ -4,7 +4,7 @@
 
 ## 2015년 진행 스터디 
   * [Top Coder](https://code.google.com/p/architect/wiki/TopCoder?ts=1422237194&updated=TopCoder)
-  * [대용량 아키텍처와 성능 튜닝](https://code.google.com/p/architect/wiki/bigArchitecture?ts=1428124010&updated=bigArchitecture)
+  * [대용량 아키텍처와 성능 튜닝](https://github.com/andstudy/afternoon/wiki/2015_bigArchitecture)
   * [데이터과학 입문](https://github.com/andstudy/afternoon/wiki/2015_DoingDataScicence)
   * [Elastic Search](https://github.com/andstudy/afternoon/wiki/2015_Elasticsearch)
 
