@@ -43,6 +43,7 @@
 | 시작발표 | [erlang 기초](http://www.slideshare.net/HyeonSeokChoi/erlang-51203196) |  최현석 |
 | 1장 | [일래스틱서치 클러스터 시작](http://www.slideshare.net/cc612/ch1-51454131) |  정민철 |
 | 2장 | [자료색인](https://github.com/andstudy/afternoon/blob/master/2015/elasticsearch/%EC%9E%90%EB%A3%8C%EC%83%89%EC%9D%B8.pdf) | 박주희 |
+| 3장 | [검색](http://www.slideshare.net/HyeonSeokChoi/elastic-search-51987804) | 최현석, 박민규 |
 
 
 ## 회비내역 
