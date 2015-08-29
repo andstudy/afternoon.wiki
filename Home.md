@@ -9,7 +9,7 @@
   * [Elastic Search](https://github.com/andstudy/afternoon/wiki/2015_Elasticsearch)
 
 ## 2014년 진행 스터디
-  * [C++ API Design](https://code.google.com/p/architect/wiki/CPP_API_Design?ts=1390019641&updated=CPP_API_Design)
+  * [C++ API Design](https://github.com/andstudy/afternoon/wiki/2014_CPP_ApiDesign)
   * [프로그래밍](https://code.google.com/p/architect/wiki/nodejs?ts=1396675448&updated=nodejs node.js)
   * [오픈소스 소프트웨어 성능 최적화 보고서](https://code.google.com/p/architect/wiki/OpenSourcePerformance?ts=1402887001&updated=OpenSourcePerformance)
   * [컴퓨터 프로그램의 구조와 해석](https://code.google.com/p/architect/wiki/SICP)
