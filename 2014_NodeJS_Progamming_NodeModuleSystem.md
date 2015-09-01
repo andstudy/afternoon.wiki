@@ -9,7 +9,7 @@
 + CommonJS Module system을 따랐다고 합니다.
 
 ### 사용 예
-```
+```javascript
 var mymodule = require('./mymodule'); //상대경로
 var mymodule = require('/home/myname/myapp/mymodule.js'); //절대경로
 var http = require('http'); //코어모듈
