@@ -9,9 +9,9 @@
 + CommonJS Module system을 따랐다고 합니다.
 
 ### 사용 예
-`var mymodule = require('./mymodule'); //상대경로
- var mymodule = require('/home/myname/myapp/mymodule.js'); //절대경로
- var http = require('http'); //코어모듈`
+`var mymodule = require('./mymodule'); //상대경로`
+`var mymodule = require('/home/myname/myapp/mymodule.js'); //절대경로`
+` var http = require('http'); //코어모듈`
 + 코어 모듈은 node_modules 폴더에서 가져온다.
 + require 한 다음 http.createServer(...) 이런 식으로 사용한다.
 
@@ -60,14 +60,14 @@ server.start();
 + 세상의 모든 module을 모은 저장소가 있다.
 + 새 모듈을 설치 할 때는 저장소에서 다운 받는다.
 + https://www.npmjs.org/
-++ 모듈 참 많다.
++ 모듈 참 많다.
 
 ### npm 사용
 + 도움말: npm help npm
 + 설치: npm install modulename
 + 의존관계 모듈까지 알아서 설치해주니 편리
 + 기타 여러 명령은 생략
-++ 특정 버전 설치, 제거, 업데이트, 설치된 목록
++ 특정 버전 설치, 제거, 업데이트, 설치된 목록
 
 ### 유명 모듈
 http: node.js의 존재 이유라고나 할까
