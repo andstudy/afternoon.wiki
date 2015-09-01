@@ -76,36 +76,39 @@ server.start();
 + 특정 버전 설치, 제거, 업데이트, 설치된 목록
 
 ### 유명 모듈
-http: node.js의 존재 이유라고나 할까
-socket.io: 소켓서버 만들 때
-express: 나름 프레임워크, 요즘 누가 http 모듈을 생으로 쓰니?
-request: HTTP request client
-async: 안 그대로 비동긴데 더 비동기로
-jade: jade 템플릿
-underscore: js 유틸리티 함수 모음
-connect: 미들웨어, 나름 유명한 듯
-uglify-js: 압축, 예쁘게 코드 정리
-그 외
-Coffee-script, Optimist, Colors, Redis, Mime, JSDOM
-쓸만한데 한 챕터로 다루기엔 작은 모듈
-underscore
-유틸리티
-관습적으로 var _ = require('underscore');로 사용해서 underscore
-또는 var us = require('underscore');
-유틸리티
-each: _.each(['apple','cherry'], function (fruit) { console.log(fruit); });
-mixin: 기존 모듈에 함수 추가
-colors
-console.log()에 색과 스타일 추가
-console.log('This Node kicks it!'.rainbow.underline);
-optimist
-명령행 옵션 분석
++ http: node.js의 존재 이유라고나 할까
++ socket.io: 소켓서버 만들 때
++ express: 나름 프레임워크, 요즘 누가 http 모듈을 생으로 쓰니?
++ request: HTTP request client
++ async: 안 그대로 비동긴데 더 비동기로
++ jade: jade 템플릿
++ underscore: js 유틸리티 함수 모음
++ connect: 미들웨어, 나름 유명한 듯
++ uglify-js: 압축, 예쁘게 코드 정리
++ 그 외
++ Coffee-script, Optimist, Colors, Redis, Mime, JSDOM
+
+### 쓸만한데 한 챕터로 다루기엔 작은 모듈
+#### underscore
++ 유틸리티
++ 관습적으로 var _ = require('underscore');로 사용해서 underscore 또는 var us = require('underscore');
++ 유틸리티
++ each: _.each(['apple','cherry'], function (fruit) { console.log(fruit); });
++ mixin: 기존 모듈에 함수 추가
+#### colors
++ console.log()에 색과 스타일 추가
++ console.log('This Node kicks it!'.rainbow.underline);
+#### optimist
++ 명령행 옵션 분석
+```javascript
 //node ./app.js -o 1 -t 2
 
 var argv = require('optimist').argv;
 console.log(argv.o + " " + argv.t);
-jsdom
-html dom object
+```
+#### jsdom
++ html dom object
+```javascript
 <!DOCTYPE html>
 <html>
 <head>
@@ -121,15 +124,18 @@ jsdom.env('./test.html',['http://code.jquery.com/jquery-1.7.1.min.js'], function
   wind = window;
 }); 
 console.log(wind.$("#test").text());
-조금은 어수선한 기타 정보
-모듈 확장자는 js, node, json
-모듈을 찾지 못 했다면 자동으로 여러 디렉토리를 뒤져본다.
-자세한 내용은 생략
-모듈 unload
-delete require.cache['./circle.js');
-내가 만든 모듈 배포
-패키지 디스크립터(package descriptor)의 여러 필수 항목을 채운다.
-이름, 설명, 버전 등
-npm init
-하위 디렉토리: examples, test, doc
-npm install. -g, npm adduser, npm publish
+```
+
+### 조금은 어수선한 기타 정보
++ 모듈 확장자는 js, node, json
++ 모듈을 찾지 못 했다면 자동으로 여러 디렉토리를 뒤져본다.
++ 자세한 내용은 생략
++ 모듈 unload
++ delete require.cache['./circle.js');
+
+###내가 만든 모듈 배포
++ 패키지 디스크립터(package descriptor)의 여러 필수 항목을 채운다.
++ 이름, 설명, 버전 등
++ npm init
++ 하위 디렉토리: examples, test, doc
++ npm install. -g, npm adduser, npm publish
