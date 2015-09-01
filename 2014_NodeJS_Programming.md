@@ -29,20 +29,20 @@
 ## 발표 자료
 | 제목        | 자료           | 발표자  | 
 | ------------- |:-------------:| -----:| 
-|시작발표|	Chrome|	김지훈|
-|3장|	노드의 코어|	최현석|
-|4장|	Node 모듈 시스템|	정희종|
-|5장|	제어흐름,비동기패턴,예외처리|	김지훈|
-|6장|	트래픽 라우팅, 파일 서비스, 미들웨어|	최문규|
-|7장|	Express 프레임워크|	양충현|
+|시작발표|	[Chrome](http://www.slideshare.net/devgrapher/high-performance-networking-in-chrome)|	김지훈|
+|3장|	노드의 코어(http://www.slideshare.net/HyeonSeokChoi/nodejs-ch3)|	최현석|
+|4장|	Node 모듈 시스템(https://code.google.com/p/architect/wiki/LearningNodeCh4Module)|	정희종|
+|5장|	제어흐름,비동기패턴,예외처리(http://www.slideshare.net/devgrapher/learning-node-ch5)|	김지훈|
+|6장|	트래픽 라우팅, 파일 서비스, 미들웨어(http://www.slideshare.net/cinari4/nodejs-36701966)|	최문규|
+|7장|	Express 프레임워크(http://www.slideshare.net/choong83/express-33957371)|	양충현|
 |8장|		|박지훈|
-|9장|	Node와 Redis를 사용한 구조화된 데이터|	박진호|
+|9장|	Node와 Redis를 사용한 구조화된 데이터(http://www.slideshare.net/jinojjan/node-js-redis)|	박진호|
 |10장|		|박주희|
-|11장|	관계형 데이터 베이스 바인딩|	최현석|
-|12장|	그래픽 및 HTML5 비디오|	김경렬|
-|13장|	웹소켓과 SOCKET.IO|	최문규|
+|11장|	관계형 데이터 베이스 바인딩(http://www.slideshare.net/HyeonSeokChoi/node-34813503)|	최현석|
+|12장|	그래픽 및 HTML5 비디오(http://www.slideshare.net/allting/node-ch12)|	김경렬|
+|13장|	웹소켓과 SOCKET.IO(http://www.slideshare.net/cinari4/nodejs-websocket)|	최문규|
 |14장|		|박지훈|
-|15장|	게이트단의보안|	양충현|
+|15장|	게이트단의보안(http://www.slideshare.net/choong83/ss-36398348)|	양충현|
 |16장|		|김경렬|
 
 
