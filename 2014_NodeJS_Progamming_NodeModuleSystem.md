@@ -60,7 +60,7 @@ server.start();
 + 세상의 모든 module을 모은 저장소가 있다.
 + 새 모듈을 설치 할 때는 저장소에서 다운 받는다.
 + https://www.npmjs.org/
-+ 모듈 참 많다.
+* 모듈 참 많다.
 
 ### npm 사용
 + 도움말: npm help npm
