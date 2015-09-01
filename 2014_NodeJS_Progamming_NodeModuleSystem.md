@@ -95,9 +95,11 @@ server.start();
 + 유틸리티
 + each: _.each(['apple','cherry'], function (fruit) { console.log(fruit); });
 + mixin: 기존 모듈에 함수 추가
+
 #### colors
 + console.log()에 색과 스타일 추가
 + console.log('This Node kicks it!'.rainbow.underline);
+
 #### optimist
 + 명령행 옵션 분석
 ```javascript
