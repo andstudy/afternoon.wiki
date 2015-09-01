@@ -21,19 +21,22 @@ var http = require('http'); //코어모듈
 + v8 + 수 많은 module
 + 웹서버? 프레임워크?
 + 직접만든 간단한 웹 서버
-`var http = require("http");
+```javascript
+var http = require("http");
 
 http.createServer(function(request, response) {
   response.writeHead(200, {"Content-Type": "text/plain"});
   response.write("Hello World");
   response.end();
-}).listen(8888);`
+}).listen(8888);
+```
 
 ### 모듈을 만들어 보자
 + 외부 호출 항수는 export 명시
 + 변수는 모듈 private
 + 아까 그 웹 서버
-`var http = require("http");
+```javascript
+var http = require("http");
 
 function start() {
   function onRequest(request, response) {
@@ -51,7 +54,8 @@ exports.start = start;
 // 실행하려면
 var server = require("./server");
 server.start();
-//*/ `
+//*/ 
+```
 
 ### 디렉토리 패키징
 + 디렉토리 하나가 하나의 모듈
