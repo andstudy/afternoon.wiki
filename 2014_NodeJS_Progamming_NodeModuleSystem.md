@@ -9,9 +9,9 @@
 + CommonJS Module system을 따랐다고 합니다.
 
 ### 사용 예
-`var mymodule = require('./mymodule'); //상대경로`
-`var mymodule = require('/home/myname/myapp/mymodule.js'); //절대경로`
-` var http = require('http'); //코어모듈`
+`    var mymodule = require('./mymodule'); //상대경로
+     var mymodule = require('/home/myname/myapp/mymodule.js'); //절대경로
+     var http = require('http'); //코어모듈`
 + 코어 모듈은 node_modules 폴더에서 가져온다.
 + require 한 다음 http.createServer(...) 이런 식으로 사용한다.
 
