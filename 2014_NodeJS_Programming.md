@@ -31,7 +31,7 @@
 | ------------- |:-------------:| -----:| 
 |시작발표|	[Chrome](http://www.slideshare.net/devgrapher/high-performance-networking-in-chrome)|	김지훈|
 |3장|	[노드의 코어](http://www.slideshare.net/HyeonSeokChoi/nodejs-ch3)|	최현석|
-|4장|	[Node 모듈 시스템](https://code.google.com/p/architect/wiki/LearningNodeCh4Module)|	정희종|
+|4장|	[Node 모듈 시스템](https://github.com/andstudy/afternoon/wiki/2014_NodeJS_Progamming_NodeModuleSystem)|	정희종|
 |5장|	[제어흐름,비동기패턴,예외처리](http://www.slideshare.net/devgrapher/learning-node-ch5)|	김지훈|
 |6장|	[트래픽 라우팅, 파일 서비스, 미들웨어](http://www.slideshare.net/cinari4/nodejs-36701966)|	최문규|
 |7장|	[Express 프레임워크](http://www.slideshare.net/choong83/express-33957371)|	양충현|
