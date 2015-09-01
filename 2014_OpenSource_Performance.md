@@ -28,20 +28,20 @@
 ## 발표 자료
 | 제목        | 자료           | 발표자  | 
 | ------------- |:-------------:| -----:| 
-|시작발표|	아두이노 소개|	김지훈|
+|시작발표|	[아두이노 소개](http://www.slideshare.net/devgrapher/arduino-rc)|	김지훈|
 |시작발표|	|	김경렬|
-|1장|	크롬의 고성능 네트워킹|	박주희|
-|2장|	Socialcalc에서 Ethercalc로|	최현석|
-|3장|	Ninja	|김지훈|
-|4장|	PugiXML	|김경렬|
-|5장|	MemShrink|	임기연|
-|6장|	최적화 원리 패턴들을 구성요소 배치와 구성 도구들에 적용하기|	장재민|
-|7장|	Infinispan|	최현석|
-|8장|	Talos|	이현동|
+|1장|	[크롬의 고성능 네트워킹](http://www.slideshare.net/juhuipark37/ss-36132128)|	박주희|
+|2장|	[Socialcalc에서 Ethercalc로](http://www.slideshare.net/HyeonSeokChoi/the-performanceofosa-ch02)|	최현석|
+|3장|	[Ninja](http://www.slideshare.net/devgrapher/performance-of-ninja)	|김지훈|
+|4장|	[PugiXML](http://www.slideshare.net/allting/ch4-pugixml)	|김경렬|
+|5장|	[MemShrink](http://www.slideshare.net/aceigy6322/mem-shrink)|	임기연|
+|6장|	[최적화 원리 패턴들을 구성요소 배치와 구성 도구들에 적용하기](http://www.slideshare.net/JamGun/6-37358779)|	장재민|
+|7장|	[Infinispan](http://www.slideshare.net/HyeonSeokChoi/the-performanceofosa-ch07-infinispan)|	최현석|
+|8장|	[Talos](http://www.slideshare.net/zzang3757/talos)|	이현동|
 |9장|	|	최문규|
 |10장|	|	박진호|
-|11장|	Warp|	임기연|
-|12장|	다운로드|	최봉영|
+|11장|	[Warp](http://www.slideshare.net/aceigy6322/warp-37489351)|	임기연|
+|12장|	[다운로드]|	최봉영|
 
 
 ## 회비내역
