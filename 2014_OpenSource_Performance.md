@@ -41,7 +41,7 @@
 |9장|	|	최문규|
 |10장|	|	박진호|
 |11장|	[Warp](http://www.slideshare.net/aceigy6322/warp-37489351)|	임기연|
-|12장|	[다운로드]|	최봉영|
+|12장|	[Bio Infomatics](https://github.com/andstudy/afternoon/blob/master/2014/opensourcePerformance/Working%20with%20Big%20Data%20in%20Bioinformatics%20v1.0.pdf)|	최봉영|
 
 
 ## 회비내역
