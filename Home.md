@@ -16,7 +16,7 @@
 
   
 ## 2013년 진행 스터디
-  * [Cocos2d-x](https://code.google.com/p/architect/wiki/cocos2d?ts=1382159553&updated=cocos2d)
+  * [Cocos2d-x](https://github.com/andstudy/afternoon/wiki/2013_Cocos2DX)
   * [하둡 완벽가이드](https://code.google.com/p/architect/wiki/Hadoop)
   * [대규모 서비스를 지탱하는 기술](https://code.google.com/p/architect/wiki/BigService)
   * [서버인프라를 지탱하는 기술](https://code.google.com/p/architect/wiki/Server_Infra?ts=1364617282&updated=Server_Infra)
