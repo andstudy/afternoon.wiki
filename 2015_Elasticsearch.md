@@ -4,20 +4,12 @@
 2015-08-01 ~ 
 
 ## 참석자 
- + 김경렬(allting)
  + 박주희(juhua77)
- + 강대명(charsyam)
  + 박민규(minq1205)
- + 김지훈(devgrapher)
  + 최현석(chois79)
- + 박진호(jinojjan)
  + 최문규(cinari4)
- + 임기연(aceigy6322)
  + 정민철(ccc612)
  + 이혜림(bmorewiselim)
- + 정진필(lark79)
- + 오근현(ocworld)
- + 이남영(onlywis)
  + 이호련(tigerjj84)
  + 최재영(lissome0)
 
