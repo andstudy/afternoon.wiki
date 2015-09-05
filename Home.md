@@ -12,7 +12,7 @@
   * [C++ API Design](https://github.com/andstudy/afternoon/wiki/2014_CPP_ApiDesign)
   * [Node.js 프로그래밍](https://github.com/andstudy/afternoon/wiki/2014_NodeJS_Programming)
   * [오픈소스 소프트웨어 성능 최적화 보고서](https://github.com/andstudy/afternoon/wiki/2014_OpenSource_Performance)
-  * [컴퓨터 프로그램의 구조와 해석](https://code.google.com/p/architect/wiki/SICP)
+  * [컴퓨터 프로그램의 구조와 해석](https://github.com/andstudy/afternoon/wiki/2014_SICP)
 
   
 ## 2013년 진행 스터디
