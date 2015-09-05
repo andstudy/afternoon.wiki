@@ -44,7 +44,7 @@
 | 3장 | [검색](http://www.slideshare.net/HyeonSeokChoi/elastic-search-51987804) | 최현석, 박민규 |
 | 4장 | 색인구조 확장:실습 | 이호련 |
 | 5장 | [검색 결과 확장](http://www.slideshare.net/cinari4/elasticsearch-server-chapter5) | 최문규 |
-
+| 6장 | [전문 검색을 넘어서](https://github.com/andstudy/afternoon/blob/master/2015/elasticsearch/%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1%EC%84%9C%EC%B9%98_6.pdf) | 이혜림|
 
 
 ## 회비내역 
