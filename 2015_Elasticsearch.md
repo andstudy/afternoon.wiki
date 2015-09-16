@@ -37,7 +37,7 @@
 | 4장 | 색인구조 확장:실습 | 이호련 |
 | 5장 | [검색 결과 확장](http://www.slideshare.net/cinari4/elasticsearch-server-chapter5) | 최문규 |
 | 6장 | [전문 검색을 넘어서](https://github.com/andstudy/afternoon/blob/master/2015/elasticsearch/%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1%EC%84%9C%EC%B9%98_6.pdf) | 이혜림, 최재영|
-| 7장 | []() | 정민철|
+| 7장 | [클러스터 세부사항](http://www.slideshare.net/cc612/ch7-52842766) | 정민철|
 | 8장 | [클러스터 관리](http://www.slideshare.net/HyeonSeokChoi/elastic-search-52735244) | 최현석|
 
 
