@@ -48,13 +48,14 @@
 
 ### 좋은 주석
 법적인 주석
-// Copyright (C) 2003,2004,2005 by Object Mentor, Inc. All rights reserved.
-// Released under the terms of the GNU General Public License version 2 or later.
+    // Copyright (C) 2003,2004,2005 by Object Mentor, Inc. All rights reserved.
+    // Released under the terms of the GNU General Public License version 2 or later.
+
 정보를 제공하는 주석
 추상메소드의 반환할 값을 설명하는 주석
 
-// Returns an instance of the Responder being tested.
-protected abstract Responder responderInstance();
+    // Returns an instance of the Responder being tested.
+    protected abstract Responder responderInstance();
 정규표현식이 시각과 날짜를 뜻한다는 주석
 
 // format matched kk:mm:ss EEE, MMM dd, yyyy
