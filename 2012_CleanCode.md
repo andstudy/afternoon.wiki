@@ -36,7 +36,7 @@
 |3장	|최문규	|[3장 함수](https://docs.google.com/presentation/d/1aeZ4XLvrFjMqeY3Hy7wFqkehH_a1OGrEhWKjxfkgZjA/edit)|
 |4장	|노재현	|[4장 주석](https://code.google.com/p/architect/wiki/CleanCodeCh4Comments)|
 |5장	|김경렬	|[5장 형식맞추기](http://www.slideshare.net/allting/cleancode-ch5)|
-|6장	|권욱진	|[6장 객체와 자료구조](https://code.google.com/p/architect/wiki/CleanCodeCh8Boundaries)|
+|6장	|권욱진	|[6장 객체와 자료구조](https://code.google.com/p/architect/wiki/CleanCodeCh6ObjectsAndDataStructures)|
 |7장	|김지현	|[8장 오류](https://code.google.com/p/architect/wiki/CleanCodeCh8Comments)|
 |8장	|권욱진	|[8장 경계](https://code.google.com/p/architect/wiki/CleanCodeCh8Boundaries)|
 |9장	|전득진	|[9장 단위테스트](https://docs.google.com/presentation/d/1SatrnqRQo5aTXfDuzFxa9c-gEhtBB3-hfcW7sVdNUBA/edit?usp=sharing)|
