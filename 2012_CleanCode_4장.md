@@ -22,11 +22,11 @@
     // Example: "Tue, 02 Apr 2003 22:18:49 GMT"
     // Example: "Tue, 02 Apr 2003 22:18:49 GMT" <--- private member가 추가되면서 의미를 잃어버림
 
-주석에는 절도가 필요하며, 부정확한 주석은 아예 없는 것보다 훨씬 더 나쁘다.
 
+주석에는 절도가 필요하며, 부정확한 주석은 아예 없는 것보다 훨씬 더 나쁘다.
 독자를 오도하고, 더 이상 지킬 필요가 없는 규칙이나 지켜서는 안 되는 규칙을 명시한다.
 
-4.1 주석은 나쁜 코드를 보완하지 못한다.
+### 주석은 나쁜 코드를 보완하지 못한다.
 주석이 필요해지면(=지저분한 모듈이라는 사실을 자각) 코드를 정리해야 한다.
 
 다른 관점에서 빠르게(지저분하게) 구현하고, 정리해가면서 코드를 완성해가는 방법과 통하는 ...
@@ -35,7 +35,7 @@
 
 난장판을 주석으로 설명하려 애쓰는 대신에 그 난장판을 깨끗이 치우는데 시간을 보내라!
 
-4.2 코드로 의도를 표현하라
+### 코드로 의도를 표현하라
 (여기서는 delegate pattern 을 활용한 주석 제거를 설명함)
 
 (delegate pattern 을 활용할 때는 추상화 수준에 주의하여야 합니다.)
@@ -45,7 +45,8 @@ if ((employee.flags & HOURLY_FLAG) && (employee.age > 65))
 비교.
 
 if (employee.isEligibleForFullBenefits())
-4.3 좋은 주석
+
+### 좋은 주석
 법적인 주석
 // Copyright (C) 2003,2004,2005 by Object Mentor, Inc. All rights reserved.
 // Released under the terms of the GNU General Public License version 2 or later.
@@ -156,7 +157,7 @@ return buildList(text.substring(match.end()));
 
 여느 주석과 마찬가지로 Javadocs 역시 독자를 오도하거나 잘못 놓이거나, 그릇된 정보를 전달할 가능성이 존재한다.
 
-4.4 나쁜 주석
+### 나쁜 주석
 대다수의 주석이 나쁜 주석이며, 허술한 코드를 지탱하거나, 엉성한 코드를 변명하거나, 미숙한 결정을 합리화하는 등 프로그래머가 주절거리는 독백에서 크게 벗어나지 못한다.
 
 주절거리는 주석
