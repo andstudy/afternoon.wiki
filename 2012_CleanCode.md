@@ -42,7 +42,7 @@
 |9장	|전득진	|[9장 단위테스트](https://docs.google.com/presentation/d/1SatrnqRQo5aTXfDuzFxa9c-gEhtBB3-hfcW7sVdNUBA/edit?usp=sharing)|
 |10장	|박기덕	|[10장 클래스](https://docs.google.com/presentation/d/1sOTzuiCVxH_yWr-06w-w1pyeJm2d1J2eaEOyqz-Xa74/edit)|
 |11장	|박기덕	|[11장 시스템](https://docs.google.com/presentation/d/1Ct16fvOJmzyEZe2hemH-eQfsCe0JWGfHTlxuf6jmInA/edit)|
-|12장	|김지현	|[12장 창발성]()|
+|12장	|김지현	|12장 창발성|
 |13장	|노재현	|[13장 동시성](https://code.google.com/p/architect/wiki/CleanCodeCh13Concurrency)|
 |14장	|김경렬	|[14장 점진적 개선](http://www.slideshare.net/allting/cleancode-ch14successive-refinement)|
 |15장	|최현석	|[15장 JUnit](http://www.slideshare.net/HyeonSeokChoi/clean-code-ch15)|
