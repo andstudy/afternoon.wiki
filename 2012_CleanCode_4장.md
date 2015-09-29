@@ -58,35 +58,36 @@
     protected abstract Responder responderInstance();
 정규표현식이 시각과 날짜를 뜻한다는 주석
 
-// format matched kk:mm:ss EEE, MMM dd, yyyy
-Pattern timeMatcher = Pattern.compile("\\d*:\\d*:\\d* \\w*, \\w* \\d*, \\d*");
-^시간과 날짜를 변환하는 클래스를 만들어 코드를 옮겨주면 더 낫고 더 깔끔하겠다.
+    // format matched kk:mm:ss EEE, MMM dd, yyyy
+    Pattern timeMatcher = Pattern.compile("\\d*:\\d*:\\d* \\w*, \\w* \\d*, \\d*");
+    ^시간과 날짜를 변환하는 클래스를 만들어 코드를 옮겨주면 더 낫고 더 깔끔하겠다.
 
 의도를 설명하는 주석
-public int compareTo(Object o) {
-        if(o instanceof WikiPagePath) {
-                WikiPagePath p = (WikiPagePath) o;
-                String compressedName = StringUtil.join(names, "");
-                String compressedArgumentName = StringUtil.join(p.names, "");
-                return compressedName.compareTo(compressedArgumentName);
-        }
+    public int compareTo(Object o) {
+            if(o instanceof WikiPagePath) {
+                    WikiPagePath p = (WikiPagePath) o;
+                    String compressedName = StringUtil.join(names, "");
+                    String compressedArgumentName = StringUtil.join(p.names, "");
+                    return compressedName.compareTo(compressedArgumentName);
+            }
         return 1; // we are greater because we are the right type.
-}
-public void testConcurrentAddWidgets() throws Exception {
-        WidgetBuilder widgetBuilder = new WidgetBuilder(new Class[]{BoldWidget.class});
-        String text = "'''bold text'''";
-        ParentWidget parent = new BoldWidget(new MockWidgetRoot(), "'''bold text'''");
-        AtomicBoolean failFlag = new AtomicBoolean(); failFlag.set(false);
+    }
+    public void testConcurrentAddWidgets() throws Exception {
+            WidgetBuilder widgetBuilder = new WidgetBuilder(new Class[]{BoldWidget.class});
+            String text = "'''bold text'''";
+            ParentWidget parent = new BoldWidget(new MockWidgetRoot(), "'''bold text'''");
+            AtomicBoolean failFlag = new AtomicBoolean(); failFlag.set(false);
+    
+            //This is our best attempt to get a race condition
+            //by creating large number of threads.
+            for (int i = 0; i < 25000; i++) {
+                    WidgetBuilderThread widgetBuilderThread = new WidgetBuilderThread(widgetBuilder, text, parent,     failFlag);
+                    Thread thread = new Thread(widgetBuilderThread);
+                    thread.start();
+            }
+            assertEquals(false, failFlag.get());
+    }
 
-        //This is our best attempt to get a race condition
-        //by creating large number of threads.
-        for (int i = 0; i < 25000; i++) {
-                WidgetBuilderThread widgetBuilderThread = new WidgetBuilderThread(widgetBuilder, text, parent, failFlag);
-                Thread thread = new Thread(widgetBuilderThread);
-                thread.start();
-        }
-        assertEquals(false, failFlag.get());
-}
 의미를 명료하게 밝히는 주석
 public void testCompareTo() throws Exception {
         WikiPagePath a = PathParser.parse("PageA");
