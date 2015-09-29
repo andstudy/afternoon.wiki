@@ -30,25 +30,25 @@
 ## 발표 자료
 | 제목        | 발표자           | 자료  | 
 | ------------- |:-------------:| -----:| 
-|시작발표	|김경렬	|컴포지트 패턴(내용추가)|
-|1장	|최현석	|1장 클린코드 Abstract Factory Pattern|
-|2장	|최현석	|2장 의미 있는 이름|
-|3장	|최문규	|3장 함수|
-|4장	|노재현	|4장 주석|
-|5장	|김경렬	|5장 형식맞추기|
-|6장	|권욱진	|6장 객체와 자료구조|
-|7장	|김지현	|8장 오류|
-|8장	|권욱진	|8장 경계|
-|9장	|전득진	|9장 단위테스트|
-|10장	|박기덕	|10장 클래스|
-|11장	|박기덕	|11장 시스템|
-|12장	|김지현	|12장 창발성|
-|13장	|노재현	|13장 동시성|
-|14장	|김경렬	|14장 점진적 개선|
-|15장	|최현석	|15장 JUnit|
-|16장	|김경렬	|16장 SerialDate 리팩토링|
+|시작발표	|김경렬	|[컴포지트 패턴](http://www.slideshare.net/allting/ss-13637756)|
+|1장	|최현석	|[1장 클린코드 Abstract Factory Pattern](http://www.slideshare.net/HyeonSeokChoi/abstract-factory-petterns)|
+|2장	|최현석	|[2장 의미 있는 이름](http://www.slideshare.net/HyeonSeokChoi/clean-code-chapter2)|
+|3장	|최문규	|[3장 함수](https://docs.google.com/presentation/d/1aeZ4XLvrFjMqeY3Hy7wFqkehH_a1OGrEhWKjxfkgZjA/edit)|
+|4장	|노재현	|[4장 주석](https://code.google.com/p/architect/wiki/CleanCodeCh4Comments)|
+|5장	|김경렬	|[5장 형식맞추기](http://www.slideshare.net/allting/cleancode-ch5)|
+|6장	|권욱진	|[6장 객체와 자료구조](https://code.google.com/p/architect/wiki/CleanCodeCh8Boundaries)|
+|7장	|김지현	|[8장 오류](https://code.google.com/p/architect/wiki/CleanCodeCh8Comments)|
+|8장	|권욱진	|[8장 경계](https://code.google.com/p/architect/wiki/CleanCodeCh8Boundaries)|
+|9장	|전득진	|[9장 단위테스트](https://docs.google.com/presentation/d/1SatrnqRQo5aTXfDuzFxa9c-gEhtBB3-hfcW7sVdNUBA/edit?usp=sharing)|
+|10장	|박기덕	|[10장 클래스](https://docs.google.com/presentation/d/1sOTzuiCVxH_yWr-06w-w1pyeJm2d1J2eaEOyqz-Xa74/edit)|
+|11장	|박기덕	|[11장 시스템](https://docs.google.com/presentation/d/1Ct16fvOJmzyEZe2hemH-eQfsCe0JWGfHTlxuf6jmInA/edit)|
+|12장	|김지현	|[12장 창발성]()|
+|13장	|노재현	|[13장 동시성](https://code.google.com/p/architect/wiki/CleanCodeCh13Concurrency)|
+|14장	|김경렬	|[14장 점진적 개선](http://www.slideshare.net/allting/cleancode-ch14successive-refinement)|
+|15장	|최현석	|[15장 JUnit](http://www.slideshare.net/HyeonSeokChoi/clean-code-ch15)|
+|16장	|김경렬	|[16장 SerialDate 리팩토링](http://www.slideshare.net/allting/cleancode-ch16-serialdaterefactoring)|
 |17장	|최동권|	|
-|Appendix-A	|최현석	|Appendix-A 동시성II|
+|Appendix-A	|최현석	|[Appendix-A 동시성II](http://www.slideshare.net/HyeonSeokChoi)|
 
 
 ## 회비내역 
