@@ -27,22 +27,22 @@
 ## 발표 자료
 | 제목        | 자료           | 발표자  | 
 | ------------- |:-------------:| -----:| 
-|시작발표	|최현석	|Ehcache|
-|시작발표	|김경렬	|Impress.js, 샘플|
-|2장	|최문규	|중심적 경향 측정하기|
-|3장	|김경렬	|변이와 분포측정하기|
-|4장	|박기덕	|확률계산하기|
-|5장	|노재현	|discrete probability |
+|시작발표	|최현석	| [Ehcache](http://www.slideshare.net/HyeonSeokChoi/overview-of-the-ehcache)|
+|시작발표	|김경렬	|[Impress.js](http://www.slideshare.net/allting/impress-js)|
+|2장	|최문규	|[중심적 경향 측정하기](https://docs.google.com/presentation/d/1o9UNCXHS6VcmGIVvxKaoiaQRMCV6Vy90lEX-enDC7TU/present#slide=id.p)|
+|3장	|김경렬	|[변이와 분포측정하기](http://www.slideshare.net/allting/hfsch3)|
+|4장	|박기덕	|[확률계산하기](https://docs.google.com/presentation/d/1yxScnlFiO3_n7MZgkrwSEnH2sL1walruP7PDqyEfkDc/edit)|
+|5장	|노재현	|[discrete probability](http://bit.ly/KJA5Bn) |
 |6장	|김성안	|[ ] |
-|7장	|최현석	|기하분포, 이항분포, 푸아송분포|
-|8장	|박기덕	|정규확률분포|
-|9장	|최문규	|정규분포 사용하기2|
-|10장	|김경렬	|모집단과 표본추정하기|
-|11장	|김연기	|Estimates Populations and Samples|
+|7장	|최현석	|[기하분포, 이항분포, 푸아송분포](http://www.slideshare.net/HyeonSeokChoi/head-first-statistics-ch7)|
+|8장	|박기덕	|[정규확률분포](https://docs.google.com/presentation/d/1WqgAJDUHczn8b8kCNUIDsxHQ5fswi7qBMH6MpONgm3M/edit)|
+|9장	|최문규	|[정규분포 사용하기2](https://docs.google.com/presentation/d/1HUhptdL3yfQii6x_Gg8Y3-nyhAQhOP_x6IxZiP9FIGk/present#slide=id.p)|
+|10장	|김경렬	|[모집단과 표본추정하기](http://www.slideshare.net/allting/hfs-ch11)|
+|11장	|김연기	|[Estimates Populations and Samples](http://images.slidesharecdn.com/headfirststatisticsch-11-120615181830-phpapp02/95/slide-1-728.jpg?1339802343)|
 |12장	|노재현	|[ ]|
 |13장	|김성안	|[ ]|
-|14장	|최현석	|Ch14|
-|15장	|김연기	|Correlation and regression|
+|14장	|최현석	|[Ch14](http://www.slideshare.net/HyeonSeokChoi/head-first-statistics14)|
+|15장	|김연기	|[Correlation and regression](http://images.slidesharecdn.com/headfirststatisticsch15-120629201754-phpapp01/95/slide-1-728.jpg?1341019108)|
 
 
 
