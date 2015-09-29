@@ -24,7 +24,7 @@
 
 ## 2012년 진행 스터디
   * [MongoDB](https://github.com/andstudy/afternoon/wiki/2012_MongoDB)
-  * [집단지성 프로그래밍](http://code.google.com/p/architect/wiki/CollectiveIntelligenceInAction)
+  * [집단지성 프로그래밍](https://github.com/andstudy/afternoon/wiki/2012_%EC%A7%91%EB%8B%A8%EC%A7%80%EC%84%B1-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
   * [Head First Statistics](http://code.google.com/p/architect/wiki/HeadFirstStatistics)
   * [Clean Code](http://code.google.com/p/architect/wiki/CleanCode)
   * [도메인주도설계](http://code.google.com/p/architect/wiki/DomainDrivenDesign)
