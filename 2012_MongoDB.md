@@ -23,20 +23,20 @@
 ## 발표 자료
 | 제목        | 자료           | 발표자  | 
 | ------------- |:-------------:| -----:| 
-|Kick Off	|발표자료 |강대명|
-|TIP 1~6	|발표자료 |송주영|	
-|TIP 7~13	|발표자료 |강대명	|
-|TIP 14~20	|발표자료 |채효철	|
-|TIP 21~28	|발표자료 |송경석	|
-|TIP 29~34	|발표자료 |윤병국	|
-|TIP 35~41	|발표자료 |신용철	|
-|TIP 42~50	|발표자료 |김경렬	|
-|1~2장	|발표자료 |최현석	|
-|3장	|발표자료 |윤병국	|
-|4~5장	|발표자료 |송경석	|
+|Kick Off	|[발표자료](http://www.slideshare.net/charsyam2/superficial-mongo-db) |강대명|
+|TIP 1~6	|[발표자료](http://www.slideshare.net/ssuserf04791/mongo-db-ch7) |송주영|	
+|TIP 7~13	|[발표자료](http://www.slideshare.net/charsyam2/50-tips-tricks-for-mongo-db-developers) |강대명	|
+|TIP 14~20	|[발표자료](http://www.slideshare.net/chaeso/db-tips-1420) |채효철	|
+|TIP 21~28	|[발표자료](http://www.slideshare.net/kyungseoksong/mongodb-index) |송경석	|
+|TIP 29~34	|[발표자료]() |윤병국	|
+|TIP 35~41	|[발표자료](http://www.slideshare.net/cosmosyc/mongo-db-tip-35-41) |신용철	|
+|TIP 42~50	|[발표자료](http://www.slideshare.net/allting/mongodb-tip42-50) |김경렬	|
+|1~2장	|[발표자료]() |최현석	|
+|3장	|[발표자료]() |윤병국	|
+|4~5장	|[발표자료](http://www.slideshare.net/kyungseoksong/mongodb-cluster) |송경석	|
+
 
 ## 회비내역
-
 | 입금        | 내용           | 금액  | 
 | ------------- |:-------------:| -----:| 
 |2012-01-14	|김경렬,신용철,최현석,송경석,채효철,윤병국	|180,000 원|
