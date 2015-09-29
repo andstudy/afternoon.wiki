@@ -23,7 +23,7 @@
   * [CODE](https://github.com/andstudy/afternoon/wiki/2013_CODE)
 
 ## 2012년 진행 스터디
-  * [MongoDB](http://code.google.com/p/architect/wiki/MongoDB)
+  * [MongoDB](https://github.com/andstudy/afternoon/wiki/2012_MongoDB)
   * [집단지성 프로그래밍](http://code.google.com/p/architect/wiki/CollectiveIntelligenceInAction)
   * [Head First Statistics](http://code.google.com/p/architect/wiki/HeadFirstStatistics)
   * [Clean Code](http://code.google.com/p/architect/wiki/CleanCode)
