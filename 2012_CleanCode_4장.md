@@ -40,11 +40,11 @@
 
 (delegate pattern 을 활용할 때는 추상화 수준에 주의하여야 합니다.)
 
-// Check to see if the employee is eligible for full benefits
-if ((employee.flags & HOURLY_FLAG) && (employee.age > 65))
+    // Check to see if the employee is eligible for full benefits
+    if ((employee.flags & HOURLY_FLAG) && (employee.age > 65))
 비교.
 
-if (employee.isEligibleForFullBenefits())
+    if (employee.isEligibleForFullBenefits())
 
 ### 좋은 주석
 법적인 주석
