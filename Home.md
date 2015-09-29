@@ -27,7 +27,7 @@
   * [집단지성 프로그래밍](https://github.com/andstudy/afternoon/wiki/2012_%EC%A7%91%EB%8B%A8%EC%A7%80%EC%84%B1-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
   * [Head First Statistics](https://github.com/andstudy/afternoon/wiki/2012_HeadFirstStatistics)
   * [Clean Code](https://github.com/andstudy/afternoon/wiki/2012_CleanCode)
-  * [도메인주도설계](http://code.google.com/p/architect/wiki/DomainDrivenDesign)
+  * [도메인주도설계](https://github.com/andstudy/afternoon/wiki/2012_DDD)
   * [프로그래머로 사는 법](http://code.google.com/p/architect/wiki/MakingitBiginSoftware)
 
 ## 스터디 후보 도서
