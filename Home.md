@@ -28,7 +28,7 @@
   * [Head First Statistics](https://github.com/andstudy/afternoon/wiki/2012_HeadFirstStatistics)
   * [Clean Code](https://github.com/andstudy/afternoon/wiki/2012_CleanCode)
   * [도메인주도설계](https://github.com/andstudy/afternoon/wiki/2012_DDD)
-  * [프로그래머로 사는 법](http://code.google.com/p/architect/wiki/MakingitBiginSoftware)
+  * [프로그래머로 사는 법](https://github.com/andstudy/afternoon/wiki/2012_%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A1%9C-%EC%82%AC%EB%8A%94-%EB%B2%95)
 
 ## 스터디 후보 도서
   * [List](http://code.google.com/p/architect/wiki/CandidateBooks?ts=1341027464&updated=CandidateBooks)
