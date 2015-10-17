@@ -7,6 +7,7 @@
   * [대용량 아키텍처와 성능 튜닝](https://github.com/andstudy/afternoon/wiki/2015_bigArchitecture)
   * [데이터과학 입문](https://github.com/andstudy/afternoon/wiki/2015_DoingDataScicence)
   * [Elastic Search](https://github.com/andstudy/afternoon/wiki/2015_Elasticsearch)
+  * [Learning Spark](https://github.com/andstudy/afternoon/wiki/2015_LearningSpark)
 
 ## 2014년 진행 스터디
   * [C++ API Design](https://github.com/andstudy/afternoon/wiki/2014_CPP_ApiDesign)
