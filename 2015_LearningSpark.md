@@ -31,8 +31,8 @@
 
 | 제목        | 자료           | 발표자  | 
 | ------------- |:-------------:| -----:| 
-| 1장-2장 |  |  최현석 |
-| 3장 |  | 최문규 |
+| 1장-2장 | [Quick Start](http://www.slideshare.net/HyeonSeokChoi/learning-spark-ch12) |  최현석 |
+| 3장 | [RDD] | 최문규 |
 
 ## 회비내역 
 
