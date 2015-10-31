@@ -33,6 +33,10 @@
 | ------------- |:-------------:| -----:| 
 | 1장-2장 | [Quick Start](http://www.slideshare.net/HyeonSeokChoi/learning-spark-ch12) |  최현석 |
 | 3장 | [RDD](http://www.slideshare.net/cinari4/chapter3-learning-spark) | 최문규 |
+| 4장 | [Pair RDD](http://www.slideshare.net/HyeonSeokChoi/pair-rdd-spark) | 최현석 |
+| 5장 | [데이터 불러오기]() | 박주희 |
+
+
 
 ## 회비내역 
 
