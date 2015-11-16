@@ -37,6 +37,8 @@
 | 5장 | [데이터 불러오기](https://github.com/andstudy/afternoon/blob/master/2015/learningSpark/ch5_data.pdf) | 박주희 |
 | 6장 | [고급 스파크 프로그래밍]() | 이호련 |
 | 7장 | [클러스터에서 운영하기](http://www.slideshare.net/HyeonSeokChoi/cluster-spark) | 최현석 |
+| 8장 | []() | 최문규 |
+| 9장 | []() | 박주희 |
 
 
 
