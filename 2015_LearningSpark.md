@@ -38,9 +38,9 @@
 | 6장 | [고급 스파크 프로그래밍]() | 이호련 |
 | 7장 | [클러스터에서 운영하기](http://www.slideshare.net/HyeonSeokChoi/cluster-spark) | 최현석 |
 | 8장 | [Tuning and Debugging](http://www.slideshare.net/cinari4/learning-spark-chatper8-tuning-and-debugging) | 최문규 |
-| 9장 | [Spark SQL](https://github.com/andstudy/afternoon/blob/master/2015/learningSpark/Ch9_SPARKSQL.pdf) | 박주희 |
+| 9장 | [Spark SQL](http://www.slideshare.net/juhuipark37/spark-sql-55494235) | 박주희 |
 | 10장 | [Spark 스트리밍]() | 이호련 |
-| 11장 | [MLib](https://github.com/andstudy/afternoon/blob/master/2015/learningSpark/Ch13.pdf) | 박주희 |
+| 11장 | [MLib](http://www.slideshare.net/juhuipark37/11-55494318) | 박주희 |
 
 
 ## 회비내역 
