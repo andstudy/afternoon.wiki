@@ -35,11 +35,11 @@
 | 3장 | [RDD](http://www.slideshare.net/cinari4/chapter3-learning-spark) | 최문규 |
 | 4장 | [Pair RDD](http://www.slideshare.net/HyeonSeokChoi/pair-rdd-spark) | 최현석 |
 | 5장 | [데이터 불러오기](https://github.com/andstudy/afternoon/blob/master/2015/learningSpark/ch5_data.pdf) | 박주희 |
-| 6장 | [고급 스파크 프로그래밍]() | 이호련 |
+| 6장 | [고급 스파크 프로그래밍](https://www.slideshare.net/secret/ghcyBFvzkg0Z1k) | 이호련 |
 | 7장 | [클러스터에서 운영하기](http://www.slideshare.net/HyeonSeokChoi/cluster-spark) | 최현석 |
 | 8장 | [Tuning and Debugging](http://www.slideshare.net/cinari4/learning-spark-chatper8-tuning-and-debugging) | 최문규 |
 | 9장 | [Spark SQL](http://www.slideshare.net/juhuipark37/spark-sql-55494235) | 박주희 |
-| 10장 | [Spark 스트리밍]() | 이호련 |
+| 10장 | [Spark 스트리밍](https://www.slideshare.net/secret/qJ1nlDLGQ7ALKw) | 이호련 |
 | 11장 | [MLib](http://www.slideshare.net/juhuipark37/11-55494318) | 박주희 |
 
 
