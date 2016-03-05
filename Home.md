@@ -3,7 +3,7 @@
   * [메일링 그룹](https://groups.google.com/d/forum/goarchitect)
 
 ## 2016년 진행 스터디 
-  * [HTTP 완벽 가이드]()
+  * [HTTP 완벽 가이드](https://github.com/andstudy/afternoon/wiki/2016_HTTP완벽가이드)
 
 
 ## 2015년 진행 스터디 
