@@ -2,6 +2,10 @@
   * [아꿈사 카페](http://cafe.naver.com/architect1)
   * [메일링 그룹](https://groups.google.com/d/forum/goarchitect)
 
+## 2016년 진행 스터디 
+  * [HTTP 완벽 가이드]()
+
+
 ## 2015년 진행 스터디 
   * [Top Coder](https://github.com/andstudy/afternoon/wiki/2015_TopCoder)
   * [대용량 아키텍처와 성능 튜닝](https://github.com/andstudy/afternoon/wiki/2015_bigArchitecture)
