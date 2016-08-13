@@ -18,7 +18,7 @@
  + 임두환(sd20215@naver.com)
  + 정현수(eqelizer@naver.com): hyunto
  + 이승용(bongbongco)
- + 
+ + 김현성(hsboee)
 
 ## 발표 순서 
 
