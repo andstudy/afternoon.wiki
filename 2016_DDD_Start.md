@@ -19,6 +19,9 @@
  + 정현수(eqelizer@naver.com): hyunto
  + 이승용(bongbongco)
  + 김현성(hsboee)
+ + 유제현(son11kr@naver.com)
+ + 박소영(pudoll_@naver.com)
+
 
 ## 발표 순서 
 
