@@ -39,7 +39,7 @@
 | 제목        | 자료           | 발표자  | 
 | ------------- |:-------------:| -----:| 
 |  1장  | [도메인모델시작](http://www.slideshare.net/sunggonSong/ddd-start-1)  | 송성곤 |
-|             |                 |      |
+|  2장  | [아키텍처 개요](http://www.slideshare.net/cc612/ddd-start-2)        | 정민철 |
 
 ## 회비내역 
 
