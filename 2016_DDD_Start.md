@@ -42,7 +42,7 @@
 |  2장  | [아키텍처 개요](http://www.slideshare.net/cc612/ddd-start-2)        | 정민철 |
 |  3장  | [Aggregate](http://www.slideshare.net/HyeonSeokChoi/ddd-start-ch3)        | 최현석 |
 |  4장  | [Repository](http://www.slideshare.net/HyeonSeokChoi/ddd-repository)  | 최현석 |
-|  5장  |   | 김현성 |
+|  5장  | [Specification](http://www.slideshare.net/JayKim38/ddd-start-5)  | 김현성 |
 |  6장  | [응용 서비스와 표현 영역](http://www.slideshare.net/junghyunsoo7/ddd-start-6)  | 정현수 |
 
 ## 회비내역 
