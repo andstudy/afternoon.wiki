@@ -6,6 +6,7 @@
   * [HTTP 완벽 가이드](https://github.com/andstudy/afternoon/wiki/2016_HTTP완벽가이드)
   * [시스템 성능 최적화](https://github.com/andstudy/afternoon/wiki/2016_시스템성능최적화)
   * [DDD Start](https://github.com/andstudy/afternoon/wiki/2016_DDD_Start)
+  * [7가지 동시성모델](https://github.com/andstudy/afternoon/wiki/2016_Seven_Concurrency_Models)
 
 
 ## 2015년 진행 스터디 
