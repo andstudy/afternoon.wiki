@@ -42,7 +42,7 @@
 | ------------- |:-------------:| -----:| 
 | 1장              |               |       |
 | 2장              | [스레드와 잠금장치](http://www.slideshare.net/sunggonSong/7-2-66880255)  | 송성곤 |
-| 3장              |                |      |
+| 3장              | [함수형 프로그래밍](http://www.slideshare.net/junghyunsoo7/7-3-67561053)               | 정현수 |
 | 4장              | [클로저의 동이성 모델](http://www.slideshare.net/HyeonSeokChoi/7-4-67265295)             | 최현석       |
 | 5장              |               |       |
 | 6장              |               |       |
