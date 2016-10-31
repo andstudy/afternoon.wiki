@@ -46,9 +46,9 @@
 | 4장              | [클로저의 동이성 모델](http://www.slideshare.net/HyeonSeokChoi/7-4-67265295) | 최현석 |
 | 5장              |               |       |
 | 6장              | [순차 프로세스 통신](http://www.slideshare.net/junghyunsoo7/7-6-67561090) | 정현수 |
-| 7장              |               |       |
+| 7장              | [데이터 병렬성](http://www.slideshare.net/HyeonSeokChoi/7-67891648)      | 최현석      |
 | 8장              |               |       |
-| 9장              |               |       |
+
 
 ## 회비내역 
 
