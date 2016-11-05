@@ -46,7 +46,7 @@
 | 5장              |               |       |
 | 6장              | [순차 프로세스 통신](http://www.slideshare.net/junghyunsoo7/7-6-67561090) | 정현수 |
 | 7장              | [데이터 병렬성](http://www.slideshare.net/HyeonSeokChoi/7-67891648)      | 최현석      |
-| 8장              | [스레드와 잠금장치](http://www.slideshare.net/sunggonSong/7-68214160) | 송성곤 |
+| 8장              | [람다아키텍처](http://www.slideshare.net/sunggonSong/7-68214160) | 송성곤 |
 
 
 ## 회비내역 
