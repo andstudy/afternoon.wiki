@@ -7,6 +7,7 @@
   * [시스템 성능 최적화](https://github.com/andstudy/afternoon/wiki/2016_시스템성능최적화)
   * [DDD Start](https://github.com/andstudy/afternoon/wiki/2016_DDD_Start)
   * [7가지 동시성모델](https://github.com/andstudy/afternoon/wiki/2016_Seven_Concurrency_Models)
+  * [함수적 사고](https://github.com/andstudy/afternoon/wiki/2016_Functional_Thinking)
 
 
 ## 2015년 진행 스터디 
