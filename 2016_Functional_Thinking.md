@@ -27,7 +27,7 @@
 | 제목        | 자료           | 발표자  | 
 | ------------- |:-------------:| -----:| 
 | 2장            | [전환](http://www.slideshare.net/HyeonSeokChoi/2-69328499) | 최현석 |
-|             |                  |     |
+| 3장            | [양도하라](http://www.slideshare.net/sunggonSong/3-69449509) | 송성곤 |
 |             |                  |     |
 |             |                  |     |
 |             |                  |     |
