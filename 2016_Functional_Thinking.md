@@ -29,7 +29,7 @@
 | 2장            | [전환](http://www.slideshare.net/HyeonSeokChoi/2-69328499) | 최현석 |
 | 3장            | [양도하라](http://www.slideshare.net/sunggonSong/3-69449509) | 송성곤 |
 | 4장            |                  |     |
-| 5장            |                  |     |
+| 5장            | [진화하기](https://github.com/andstudy/afternoon/blob/master/2016/functional_thinking/5.pdf)           | 박주희    |
 | 6장            |                  |     |
 | 7장            | [실용적사고](http://www.slideshare.net/sunggonSong/ss-69760220) | 송성곤 |
 
