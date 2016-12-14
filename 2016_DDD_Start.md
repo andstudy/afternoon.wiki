@@ -44,7 +44,7 @@
 |  4장  | [Repository](http://www.slideshare.net/HyeonSeokChoi/ddd-repository)  | 최현석 |
 |  5장  | [Specification](http://www.slideshare.net/JayKim38/ddd-start-5)  | 김현성 |
 |  6장  | [응용 서비스와 표현 영역](http://www.slideshare.net/junghyunsoo7/ddd-start-6)  | 정현수 |
-|  7장,8장 |   |  |
+|  7장,8장 | [도메인서비스, 애그리거트 트랜잭션 관리](https://www.evernote.com/l/ABXCIV_nVpRI3JKgTghx4uIBnL3roMtVu80)  | 박민규 |
 |  9장  | [Bounded Context](http://www.slideshare.net/HyeonSeokChoi/bounded-context)  | 최현석 |
 | 10장  | [이벤트](http://www.slideshare.net/sunggonSong/ddd-start-10)  | 송성곤 |
 | 11장  |   |  |
