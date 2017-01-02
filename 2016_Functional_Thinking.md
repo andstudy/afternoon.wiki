@@ -30,7 +30,7 @@
 | 3장            | [양도하라](http://www.slideshare.net/sunggonSong/3-69449509) | 송성곤 |
 | 4장            | [열심히보다는현명하게](http://www.slideshare.net/minq1205/4-70139993)| 박민규     |
 | 5장            | [진화하기](https://github.com/andstudy/afternoon/blob/master/2016/functional_thinking/5.pdf)           | 박주희    |
-| 6장            |                  |     |
+| 6장            | [전진하라](http://www.slideshare.net/zzang3757/ss-70582084) | 이현동 |
 | 7장            | [실용적사고](http://www.slideshare.net/sunggonSong/ss-69760220) | 송성곤 |
 
 
