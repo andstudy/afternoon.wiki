@@ -2,7 +2,7 @@
   * [아꿈사 카페](http://cafe.naver.com/architect1)
   * [메일링 그룹](https://groups.google.com/d/forum/goarchitect)
 
-## 2017년 진행 스터디 
+## 2017년 진행 스터디 - 딥러닝
   * [텐서플로 첫걸음](https://github.com/andstudy/afternoon/wiki/2017_TensorFlow)
 
 ## 2016년 진행 스터디 
