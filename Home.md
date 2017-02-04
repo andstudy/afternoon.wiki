@@ -3,7 +3,7 @@
   * [메일링 그룹](https://groups.google.com/d/forum/goarchitect)
 
 ## 2017년 진행 스터디 
-  * [텐서플로 첫걸음](https://github.com/andstudy/afternoon/wiki/2017_-TensorFlow)
+  * [텐서플로 첫걸음](https://github.com/andstudy/afternoon/wiki/2017_TensorFlow)
 
 ## 2016년 진행 스터디 
   * [HTTP 완벽 가이드](https://github.com/andstudy/afternoon/wiki/2016_HTTP완벽가이드)
