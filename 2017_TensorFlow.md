@@ -8,7 +8,10 @@
  + 박민규(minq1205)
  + 최현석(chois79)
  + 송성곤(durigon.song)
- + 정명교(myungkyojung@gmail.com)
+ + 최종현(excelsiorcjh)
+ + 김세희(hee5481)
+ + 김승도(naya7636@naver.com)
+ + 권경덕(kkd927)
 
 
 ## 발표 순서 
