@@ -8,6 +8,7 @@
  + 박민규(minq1205)
  + 최현석(chois79)
  + 송성곤(durigon.song)
+ + 정명교(myungkyojung)
  + 최종현(excelsiorcjh)
  + 김세희(hee5481)
  + 김승도(naya7636@naver.com)
