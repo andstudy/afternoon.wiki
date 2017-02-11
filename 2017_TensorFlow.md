@@ -34,5 +34,6 @@
 | total |  | 0  | 0 |  |
 
 ## 참고 자료 
-https://github.com/rickiepark/first-steps-with-tensorflow
-https://www.kaggle.com/
+책 예제 : https://github.com/rickiepark/first-steps-with-tensorflow
+
+데이터 : https://www.kaggle.com/
