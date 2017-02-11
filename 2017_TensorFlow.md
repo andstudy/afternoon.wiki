@@ -35,3 +35,4 @@
 
 ## 참고 자료 
 https://github.com/rickiepark/first-steps-with-tensorflow
+https://www.kaggle.com/
