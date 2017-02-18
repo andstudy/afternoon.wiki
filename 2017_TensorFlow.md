@@ -6,8 +6,9 @@
 ## 참석자 
  + 박주희(juhua77)
  + 박민규(minq1205)
- + 최현석(chois79)
  + 송성곤(durigon.song)
+ + 이현동(zzang4073757)
+ + 최현석(chois79)
  + 정명교(myungkyojung)
  + 최종현(excelsiorcjh)
  + 김세희(hee5481)
