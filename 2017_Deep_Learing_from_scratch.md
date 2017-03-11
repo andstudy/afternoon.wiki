@@ -29,8 +29,8 @@
 
 | 날짜        | 입금           | 출금  |  용도  | 기타  | 
 | ---------- |:-------------:| -----:| -----:| -----:| 
+| total      |               | 0     | 0     |       |
 
-| total |  | 0  | 0 |  |
 
 ## 참고 자료 
 유투브 : https://www.youtube.com/watch?v=BS6O0zOGX4E&list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm
