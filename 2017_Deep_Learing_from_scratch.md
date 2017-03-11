@@ -40,9 +40,8 @@
 
 
 ## 참고 자료 
-유투브 : https://www.youtube.com/watch?v=BS6O0zOGX4E&list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm
-
-데이터 : https://www.kaggle.com/
+ + 유투브 : https://www.youtube.com/watch?v=BS6O0zOGX4E&list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm
+ + 데이터 : https://www.kaggle.com/
 
 ## 이후 스터디
  + http://www.yes24.com/24/goods/32520392?scode=032&OzSrank=7
