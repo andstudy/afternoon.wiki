@@ -12,6 +12,7 @@
  + 정명교(myungkyojung)
  + 최종현(excelsiorcjh)
  + 권경덕(kkd927)
+ + 이연주(hongroba)
 
 
 ## 발표 순서 
