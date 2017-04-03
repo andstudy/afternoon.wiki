@@ -34,7 +34,7 @@
 | 2장 | 퍼셉트론         |  박민규    |
 | 3장 | 신경망          |  정명교    |
 | 4장 | [신경망 학습](https://github.com/andstudy/afternoon/blob/master/2017/deep_learning/chapter_4.pdf)      |  박주희    |
-| 5장 | 오차 역전파 법   |  최현석    |
+| 5장 | [오차 역전파 법](https://www.slideshare.net/HyeonSeokChoi/ch05-74214138)   |  최현석    |
 | 6장 |               |  박주희    |
 | 7장 |               |  최종현    |
 | 8장 |               |  송성곤    |
