@@ -10,7 +10,7 @@
  + 최현석(chois79)
  + 정명교(myungkyojung)
  + 최종현(excelsiorcjh)
- + 김진성()
+ + 김진성(kerow@hanmail.net)
 
 
 ## 발표 순서 
