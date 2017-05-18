@@ -36,7 +36,7 @@
 | 4장 | [신경망 학습](https://github.com/andstudy/afternoon/blob/master/2017/deep_learning/chapter_4.pdf)      |  박주희    |
 | 5장 | [오차 역전파 법](https://www.slideshare.net/HyeonSeokChoi/ch05-74214138)   |  최현석    |
 | 6장 | [학습 관련 기술들](https://github.com/andstudy/afternoon/blob/master/2017/deep_learning/chapter_6.pdf) |  박주희    |
-| 7장 |               |  최종현    |
+| 7장 | [합성곱 신경망](https://www.slideshare.net/secret/Nb62wLAxZYKyIp)              |  최종현    |
 | 8장 |[딥러닝](https://www.slideshare.net/sunggonSong/8-75266382) |  송성곤    |
 
 ## 회비내역 
