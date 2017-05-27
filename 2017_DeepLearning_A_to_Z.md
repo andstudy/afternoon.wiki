@@ -11,6 +11,7 @@
  + 정명교(myungkyojung)
  + 최종현(excelsiorcjh)
  + 김진성(kerow@hanmail.net)
+ + 김욱(decom0405)
 
 
 ## 발표 순서 
