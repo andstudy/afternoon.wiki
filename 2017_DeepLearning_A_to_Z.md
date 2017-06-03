@@ -35,7 +35,7 @@
 | 4장| | |
 | 5장| | |
 | 6장| | |
-| 7장| [RNN](https://www.slideshare.net/ssuser5ac863/rnn-76606859)| 최종현|
+| 7장| [RNN(재귀신경망)](https://www.slideshare.net/ssuser5ac863/rnn-76606859)| 최종현|
 | 8장| | |
 ## 회비내역 
 
