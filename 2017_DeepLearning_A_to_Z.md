@@ -31,7 +31,7 @@
 | 제목        | 자료           | 발표자  | 
 | ------------- |:-------------:| -----:| 
 | 2,3장|[신경망, 확률적 경사 하강법](https://github.com/andstudy/afternoon/blob/master/2017/deep_learning_a_to_z/ch_2_3.pdf) | 박주희 |
-| 4장| | |
+| 4장| [오차역전파법](https://www.slideshare.net/HyeonSeokChoi/ch04-76995066)| 최현석 |
 | 5장| | |
 | 6장| | |
 | 7장| [RNN(재귀신경망)](https://www.slideshare.net/ssuser5ac863/rnn-76606859)| 최종현|
