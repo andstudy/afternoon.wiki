@@ -50,6 +50,11 @@
 |             |            |        |       |       |
 | total |  | 0  | 0 |  |
 
+
+## 프로젝트 과제 링크
+  + 
+  + 
+
 ## 참고 자료 
 동영상 강의: 김성훈. [모두를 위한 딥러닝](https://www.youtube.com/playlist?list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm)
 프로젝트 과제: https://www.cs.toronto.edu/~kriz/cifar.html
