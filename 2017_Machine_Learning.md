@@ -7,11 +7,13 @@
  + 박주희(juhua77)
  + 박민규(minq1205)
  + 송성곤(durigon.song)
+ + 정민철(ccc612)
  + 최현석(chois79)
  + 정명교(myungkyojung)
  + 최종현(excelsiorcjh)
  + 김진성(kerow@hanmail.net)
  + 김욱(decom0405)
+
 
 
 ## 발표 순서 
