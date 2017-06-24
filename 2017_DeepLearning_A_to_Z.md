@@ -32,7 +32,7 @@
 | ------------- |:-------------:| -----:| 
 | 2,3장|[신경망, 확률적 경사 하강법](https://github.com/andstudy/afternoon/blob/master/2017/deep_learning_a_to_z/ch_2_3.pdf) | 박주희 |
 | 4장| [오차역전파법](https://www.slideshare.net/HyeonSeokChoi/ch04-76995066)| 최현석 |
-| 5장| | 박민규 |
+| 5장| [자기부호화기](https://www.slideshare.net/minq1205/ch5-77220717) | 박민규 |
 | 6장| [CNN(합성곱신경망)](https://www.slideshare.net/sunggonSong/ss-76396618)| 송성곤 |
 | 7장| [RNN(재귀신경망)](https://www.slideshare.net/ssuser5ac863/rnn-76606859)| 최종현|
 | 8장| | 김진성 |
