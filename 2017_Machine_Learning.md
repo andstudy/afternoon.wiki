@@ -37,7 +37,7 @@
 | 4장 | [다층 퍼셉트론](https://www.slideshare.net/HyeonSeokChoi/ch04-77449492) | 최현석 |
 | 5장 | 방사기저 함수와 스플라인 | 박민규 |
 | 6장 |  |  |
-| 7장 |  |  |
+| 7장 | [확률학습](https://www.slideshare.net/ssuser4b667c1/ch7-77733906) | 김진성  |
 | 8장 |  |  |
 | 9장 |  |  |
 | 10장 |  |  |
