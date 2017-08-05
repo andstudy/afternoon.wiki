@@ -13,6 +13,7 @@
  + 최종현(excelsiorcjh)
  + 김진성(kerow@hanmail.net)
  + 김욱(decom0405)
+ + 김지웅(arzirong)
 
 
 ## 발표 순서 
