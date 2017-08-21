@@ -48,7 +48,7 @@
 | 9장 |  |  |
 | 10장 | [진화학습](https://www.slideshare.net/cc612/10-78592255/cc612/10-78592255) | 정민철 |
 | 11장 |  |  |
-| 12장 | [확률학습](https://www.slideshare.net/ssuser4b667c1/ch12-79004711) | 김진성 |
+| 12장 | [트리학습](https://www.slideshare.net/ssuser4b667c1/ch12-79004711) | 김진성 |
 | 13장 |  |  |
 | 14장 |  |  |
 | 15장 |  |  |
