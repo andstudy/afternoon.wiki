@@ -47,11 +47,11 @@
 | 8장 |  |  |
 | 9장 |  |  |
 | 10장 | [진화학습](https://www.slideshare.net/cc612/10-78592255/cc612/10-78592255) | 정민철 |
-| 11장 |  |  |
+| 11장 | [강화학습](https://www.slideshare.net/ssuser5ac863/chap11-80073027) | 최종현 |
 | 12장 | [트리학습](https://www.slideshare.net/ssuser4b667c1/ch12-79004711) | 김진성 |
 | 13장 | [앙상블 학습](https://www.slideshare.net/cc612/13-79153707) | 정민철 |
 | 14장 |  |  |
-| 15장 |  |  |
+| 15장 | [마코프체인몬터카를로](https://www.slideshare.net/ssuser5ac863/chap115)  | 최종현  |
 | 16장 |  |  |
 | 17장 |  |  |
 | 18장 |  |  |
