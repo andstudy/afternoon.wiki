@@ -42,7 +42,7 @@
 | 3장 | 뉴런, 뉴럴 네트워크, 선형 판별식 | 김욱 |
 | 4장 | [다층 퍼셉트론](https://www.slideshare.net/HyeonSeokChoi/ch04-77449492) | 최현석 |
 | 5장 | 방사기저 함수와 스플라인 | 박민규 |
-| 6장 |  |  |
+| 6장 | [차원 축소](https://www.slideshare.net/ssuser5ac863/chap06-dimensionality-reduction) | 최종현 |
 | 7장 | [확률학습](https://www.slideshare.net/ssuser4b667c1/ch7-77733906) | 김진성  |
 | 8장 |  |  |
 | 9장 |  |  |
