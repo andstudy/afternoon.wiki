@@ -7,6 +7,7 @@
   * [밑바닥부터 시작하는 딥러닝](https://github.com/andstudy/afternoon/wiki/2017_Deep_Learing_from_scratch)
   * [딥러닝 제대로 시작하기](https://github.com/andstudy/afternoon/wiki/2017_DeepLearning_A_to_Z)
   * [머신러닝 가이드](https://github.com/andstudy/afternoon/wiki/2017_Machine_Learning)
+  * [프로그래머를 위한 선형대수학](https://github.com/andstudy/afternoon/wiki/프로그래머를-위한-선형대수학)
 
 ## 2016년 진행 스터디 
   * [HTTP 완벽 가이드](https://github.com/andstudy/afternoon/wiki/2016_HTTP완벽가이드)
