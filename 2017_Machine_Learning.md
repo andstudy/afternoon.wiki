@@ -53,7 +53,7 @@
 | 14장 |  |  |
 | 15장 | [마코프체인몬터카를로](https://www.slideshare.net/ssuser5ac863/chap115)  | 최종현  |
 | 16장 |  |  |
-| 17장 | [대칭가중치와 심층신뢰네트워크](https://www.slideshare.net/sunggonSong/ss-81876309) | 송성곤곤 |
+| 17장 | [대칭가중치와 심층신뢰네트워크](https://www.slideshare.net/sunggonSong/ss-81876309) | 송성곤 |
 | 18장 |  |  |
 
 ## 회비내역 
