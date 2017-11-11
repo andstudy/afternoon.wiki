@@ -16,6 +16,8 @@
  + 김욱(decom0405)
  + 김지웅(arzirong)
  + 이하륜(ryun2018)
+ + 김상기(sangiki82@nate.com)
+
 
 ## 발표 순서 
 
