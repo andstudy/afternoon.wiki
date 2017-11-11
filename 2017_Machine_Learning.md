@@ -44,7 +44,7 @@
 | 5장 | 방사기저 함수와 스플라인 | 박민규 |
 | 6장 | [차원 축소](https://www.slideshare.net/ssuser5ac863/chap06-dimensionality-reduction) | 최종현 |
 | 7장 | [확률학습](https://www.slideshare.net/ssuser4b667c1/ch7-77733906) | 김진성  |
-| 8장 |  |  |
+| 8장 | [서포트벡터머신](https://www.slideshare.net/secret/zc5zEFntjuC5dy) | 송성곤 |
 | 9장 |  |  |
 | 10장 | [진화학습](https://www.slideshare.net/cc612/10-78592255/cc612/10-78592255) | 정민철 |
 | 11장 | [강화학습](https://www.slideshare.net/ssuser5ac863/chap11-80073027) | 최종현 |
