@@ -17,6 +17,8 @@
  + 김지웅(arzirong)
  + 이하륜(ryun2018)
  + 김상기(sangiki82@nate.com)
+ + 이경건(hwiorn@gmail.com)
+ + 김민수(youllgone@gmail.com)
 
 
 ## 발표 순서 
