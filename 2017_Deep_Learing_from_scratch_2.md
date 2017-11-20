@@ -38,7 +38,7 @@
 | 2장 | [퍼셉트론](https://www.slideshare.net/HyeonSeokChoi/ch2-81876653)         | 최현석 |
 | 3장 | 신경망          | 박민규  |
 | 4장 | 신경망 학습      | 김지웅  |
-| 5장 | 오차 역전파 법    | 최현석 |
+| 5장 | [오차 역전파 법](https://www.slideshare.net/secret/8QisUBWULHk5QU)    | 최현석 |
 | 6장 | [학습 관련 기술들](https://www.slideshare.net/secret/bZxBkgCvebi8wm)  |  최종현|
 | 7장 | 합성곱 신경망     | 박주희 |
 | 8장 | 딥러닝          |  송성곤|
