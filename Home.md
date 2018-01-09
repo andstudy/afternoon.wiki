@@ -3,7 +3,7 @@
   * [메일링 그룹](https://groups.google.com/d/forum/goarchitect)
 
 ## 2018년 진행 스터디
-* [코딩더매트릭스]
+* [코딩더매트릭스](https://github.com/andstudy/afternoon/wiki/2018_CodingTheMatrix)
 
 ## 2017년 진행 스터디 - 딥러닝
   * [텐서플로 첫걸음](https://github.com/andstudy/afternoon/wiki/2017_TensorFlow)
