@@ -1,0 +1,57 @@
+# [코딩 더 매트릭스](http://www.yes24.com/24/goods/17967245?scode=029)
+
+2018-01-06 ~ 
+
+## 참석자 
+ + 박주희(juhua77)
+ + 박민규(minq1205)
+ + 최종현(excelsiorcjh)
+ + 김진성(kerow@hanmail.net)
+ + 김지웅(arzirong)
+ + 이경건(hwiorn@gmail.com)
+ + 김기태
+ + 조지은
+ + 양승원
+ + 김동억
+
+
+## 발표 순서 
+|  주차  |   발표 날짜    |     범위     | 발표자  |
+| :--: | :--------: | :--------: | :--: |
+| 1주차  | 2018.01.13 | 3.1 ~ 3.7  | 김기태  |
+|      |            | 3.8 ~ 3.14 | 김진성  |
+| 2주차  | 2018.01.20 | 4.1 ~ 4.3  | 조지은  |
+|      |            | 4.4 ~ 4.8  | 최종현  |
+| 3주차  | 2018.01.27 |   5 장 전체   | 박민규  |
+| 4주차  | 2018.02.03 |   6장 전체    | 이경건  |
+| 5주차  | 2018.02.10 |   7장 전체    | 양승원  |
+| 6주차  | 2018.02.24 |   8장 전체    | 박주희  |
+| 7주차  | 2018.03.03 |   9장 전체    | 김동억  |
+
+
+## 발표 자료
+
+| 제목        | 자료           | 발표자  | 
+| ------------- |:-------------:| -----:| 
+| 1장 | [함수](https://github.com/ExcelsiorCJH/Study/blob/master/LinearAlgebra/CodingTheMatrix/Chap01%20-%20The%20Function/Chap01-The_Function.ipynb)         | 최종현 |
+| 2장 | [필드](https://github.com/ExcelsiorCJH/Study/blob/master/LinearAlgebra/CodingTheMatrix/Chap02%20-%20The%20Field/Chap02-The_Field.ipynb)         | 최종현  |
+| 3장 |  벡터    | 김기태, 김진성  |
+| 4장 |  벡터공간   | 조지은, 최종현 |
+| 5장 | 행렬  |  박민규 |
+| 6장 | 기저    | 이경건 |
+| 7장 | 차원          | 양승원|
+| 8장 | 가우스소거법          | 박주희|
+| 9장 | 내적         |  김동억|
+
+## 회비내역 
+
+| 날짜        | 입금           | 출금  |  용도  | 기타  | 
+| ---------- |:-------------:| -----:| -----:| -----:| 
+| 2018.01.06 |     200,000     | 27,000 |  스터디 대여료   |  |
+| total | 200,000 | - 27,000   | 173,000   |       |
+
+
+## 참고 자료 
+ + 코딩 더 매트릭스 소스코드1 : http://resources.codingthematrix.com/
+ + 코딩 더 매트릭스 소스코드2 : https://github.com/RestrictedZone/codingTheMatrix
+ + 코딩 더 매트릭스 사이터 : http://codingthematrix.com/
