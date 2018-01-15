@@ -36,7 +36,7 @@
 | ------------- |:-------------:| -----:| 
 | 1장 | [함수](https://github.com/ExcelsiorCJH/Study/blob/master/LinearAlgebra/CodingTheMatrix/Chap01%20-%20The%20Function/Chap01-The_Function.ipynb)         | 최종현 |
 | 2장 | [필드](https://github.com/ExcelsiorCJH/Study/blob/master/LinearAlgebra/CodingTheMatrix/Chap02%20-%20The%20Field/Chap02-The_Field.ipynb)         | 최종현  |
-| 3장 |  [벡터_1](https://www.slideshare.net/secret/9OtgISVhDu6bxe) [벡터_2](https://www.slideshare.net/ssuser4b667c1/3-86150741)   | 김기태, 김진성  |
+| 3장 |  [벡터_1](https://www.slideshare.net/secret/9OtgISVhDu6bxe), [벡터_2](https://www.slideshare.net/ssuser4b667c1/3-86150741)   | 김기태, 김진성  |
 | 4장 |  벡터공간   | 조지은, 최종현 |
 | 5장 | 행렬  |  박민규 |
 | 6장 | 기저    | 이경건 |
