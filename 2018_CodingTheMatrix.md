@@ -38,23 +38,23 @@
 | 1장   | [함수](https://github.com/ExcelsiorCJH/Study/blob/master/LinearAlgebra/CodingTheMatrix/Chap01%20-%20The%20Function/Chap01-The_Function.ipynb) |      최종현 |
 | 2장   | [필드](https://github.com/ExcelsiorCJH/Study/blob/master/LinearAlgebra/CodingTheMatrix/Chap02%20-%20The%20Field/Chap02-The_Field.ipynb) |      최종현 |
 | 3장   | [벡터_1](https://www.slideshare.net/secret/9OtgISVhDu6bxe) | 김기태, 김진성 |
-| 4장   |                   벡터공간                   | 조지은, 최종현 |
-| 5장   |                    행렬                    |      박민규 |
-| 6장   |                    기저                    |      이경건 |
+| 4장   | [벡터공간](http://nbviewer.jupyter.org/github/ExcelsiorCJH/Study/blob/master/LinearAlgebra/CodingTheMatrix/Chap04%20-%20The%20Vector%20Space/Chap04-The_Vector_Space.ipynb) | 조지은, 최종현 |
+| 5장   |                    행렬                    | 김지웅, 박민규 |
+| 6장   |                    기저                    | 이경건, 최종현 |
 | 7장   |                    차원                    |      양승원 |
 | 8장   |                  가우스소거법                  |      박주희 |
 | 9장   |                    내적                    |      김동억 |
 
 ## 회비내역 
 
-| 날짜         |   입금    |        출금 |       용도 |   기타 |
-| ---------- | :-----: | --------: | -------: | ---: |
-| 2018.01.06 | 200,000 |    27,000 |  스터디 대여료 |      |
-| 2018.01.13 |         |    27,000 |  스터디 대여료 |      |
-| 2018.01.20 |         |    33,000 |  스터디 대여료 |      |
-| 2018.01.27 |         |    33,000 |  스터디 대여료 |      |
-|            |         |    44,000 | 간식(맥도날드) |      |
-| total      | 200,000 | - 164,000 |  잔액: 36,000 |      |
+| 날짜         |   입금    |        출금 |         용도 |   기타 |
+| ---------- | :-----: | --------: | ---------: | ---: |
+| 2018.01.06 | 200,000 |    27,000 |    스터디 대여료 |      |
+| 2018.01.13 |         |    27,000 |    스터디 대여료 |      |
+| 2018.01.20 |         |    33,000 |    스터디 대여료 |      |
+| 2018.01.27 |         |    33,000 |    스터디 대여료 |      |
+|            |         |    44,000 |   간식(맥도날드) |      |
+| total      | 200,000 | - 164,000 | 잔액: 36,000 |      |
 
 
 ## 참고 자료 
