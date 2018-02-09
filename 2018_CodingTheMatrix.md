@@ -41,7 +41,7 @@
 | 4장   | [벡터공간](http://nbviewer.jupyter.org/github/ExcelsiorCJH/Study/blob/master/LinearAlgebra/CodingTheMatrix/Chap04%20-%20The%20Vector%20Space/Chap04-The_Vector_Space.ipynb) | 조지은, 최종현 |
 | 5장   |                    행렬                    | 김지웅, 박민규 |
 | 6장   |                    기저                    | 이경건, 최종현 |
-| 7장   |                    차원                    |      양승원 |
+| 7장   |                    차원(https://www.slideshare.net/secret/2ySR1PIyjf2CRx)        |      양승원 |
 | 8장   |                  가우스소거법                  |      박주희 |
 | 9장   |                    내적                    |      김동억 |
 
