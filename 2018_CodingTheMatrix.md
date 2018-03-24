@@ -52,7 +52,7 @@
 | 8장  |                         가우스소거법                         |          박주희 |
 | 9장  |                             내적                             |          김동억 |
 | 10장 | [직교화](http://nbviewer.jupyter.org/github/ExcelsiorCJH/Study/blob/master/LinearAlgebra/CodingTheMatrix/Chap10%20-%20Orthogonalization/Chap10-Orthogonalization.ipynb) |          최종현 |
-| 11장 |                          특수 기저                           |          김진성 |
+| 11장 |                          [특수 기저](https://www.slideshare.net/ssuser4b667c1/ch11-91765794)                           |          김진성 |
 | 12장 |                         특이값 분해                          |          박주희 |
 | 13장 | 고유벡터<br/>13.1~13.8 : 이경건 <br />13.9 ~ 13.14 : 김기태  | 이경건,  김기태 |
 | 14장 |                        선형 프로그램                         |          김동억 |
