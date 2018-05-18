@@ -40,11 +40,11 @@
 | 제목 |                             자료                             | 발표자 |
 | ---- | :----------------------------------------------------------: | -----: |
 | 1장  | [베이안 추론의 철학](https://github.com/ExcelsiorCJH/Bayesian-with-Python/tree/master/Chap01-Introduction) | 최종현 |
-| 2장  |                                                              | 김상기 |
-| 3장  |                                                              | 이경건 |
-| 4장  |                                                              | 김진성 |
-| 5장  |                                                              | 이석우 |
-| 6장  |                                                              | 주남정 |
+| 2장  | [PyMC 더 알아보기](https://github.com/ExcelsiorCJH/Bayesian-with-Python/blob/master/Chap02-MorePyMC/Chap02-MorePyMC.ipynb)                                                             | 김상기 |
+| 3장  |  [MCMC 블랙박스 열기](https://github.com/ExcelsiorCJH/Bayesian-with-Python/blob/master/Chap03-MCMC/Chap03-Intro_MCMC.ipynb)                                                            | 이경건 |
+| 4장  |  [아무도 알려주지 않는 위대한 이론](https://github.com/ExcelsiorCJH/Bayesian-with-Python/blob/master/Chap04-TheGreatestTheoremNeverTold/Chap04-TheGreatestTheoremNeverTold.ipynb)                                                            | 김진성 |
+| 5장  | [오히려 큰 손해를 보시겠습니까?](https://github.com/ExcelsiorCJH/Bayesian-with-Python/blob/master/Chap05-LossFunctions/Chap05-LossFunctions.ipynb)                                                             | 이석우 |
+| 6장  |  [우선순위 바로잡기](https://github.com/ExcelsiorCJH/Bayesian-with-Python/blob/master/Chap06-Priorities/Chap06-Priors.ipynb)                                                            | 주남정 |
 | 7장  |                                                              | 김동억 |
 
 
