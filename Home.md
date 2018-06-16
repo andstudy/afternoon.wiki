@@ -5,6 +5,7 @@
 ## 2018년 진행 스터디
 * [코딩더매트릭스](https://github.com/andstudy/afternoon/wiki/2018_CodingTheMatrix)
 * [프로그래머를 위한 베이지안 with 파이썬](https://github.com/andstudy/afternoon/wiki/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%B2%A0%EC%9D%B4%EC%A7%80%EC%95%88-with-%ED%8C%8C%EC%9D%B4%EC%8D%AC)
+* [러닝 텐서플로(Learning TensorFlow)](https://github.com/andstudy/afternoon/wiki/%EB%9F%AC%EB%8B%9D-%ED%85%90%EC%84%9C%ED%94%8C%EB%A1%9C(Learning-TensorFlow))
 
 ## 2017년 진행 스터디 - 딥러닝
   * [텐서플로 첫걸음](https://github.com/andstudy/afternoon/wiki/2017_TensorFlow)
