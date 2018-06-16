@@ -1,4 +1,4 @@
-+ # [러닝 텐서플로](http://www.yes24.com/24/goods/60506589?scode=032&OzSrank=2)
+# [러닝 텐서플로](http://www.yes24.com/24/goods/60506589?scode=032&OzSrank=2)
 
      2018-06-02 ~ 2018-07-21
 
